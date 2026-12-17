@@ -7,4 +7,4 @@
 데이터 요청 실패
 
 ---
-Updated at: 2026-12-17 06:56:07 (Server Time)
+Updated at: 2026-12-17 14:05:00 (Server Time)
